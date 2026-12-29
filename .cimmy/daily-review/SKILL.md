@@ -20,6 +20,6 @@ See how the apps and packages fit together, then trace one or two important path
 - missing user or tenant checks
 - connections, startup order or long-lived handles that will hurt in production
 
-Report the strongest eight at most, each with severity, file paths, why it matters and a suggested fix. Add what looks sound and what you didn't check. If nothing important is wrong, say so.
+Report the strongest eight at most. Give each one these labels, because Cimmy formats them: `**Severity:**` (high, medium or low), `**Where:**`, `**Issue:**`, `**Why it matters:**` and `**Suggestion:**`. Add what looks sound and what you didn't check. If nothing important is wrong, say so.
 
 Write only to `/work/out/report.md`. Don't change the repo, push, or print secrets.
